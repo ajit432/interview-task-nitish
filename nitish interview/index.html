@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Banner with Interactive Orbit Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="asset/image.png" alt="Logo" class="logo-img">
+                <span class="logo-text">CONNECTZ</span>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                </ul>
+            </nav>
+            
+            <!-- CTA Button -->
+            <div class="header-cta">
+                <button class="cta-button">Get Started</button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-banner">
+        <!-- Animated Corner Elements -->
+        <div class="corner-animation left-corner">
+            <div class="floating-icon icon-1">⚡</div>
+            <div class="floating-icon icon-2">🌟</div>
+            <div class="floating-icon icon-3">💎</div>
+            <div class="pulse-ring ring-1"></div>
+            <div class="pulse-ring ring-2"></div>
+        </div>
+        
+        <div class="corner-animation right-corner">
+            <div class="bouncing-shape shape-1"></div>
+            <div class="bouncing-shape shape-2"></div>
+            <div class="bouncing-shape shape-3"></div>
+            <div class="rotating-element"></div>
+            <div class="oscillating-dot dot-1"></div>
+            <div class="oscillating-dot dot-2"></div>
+        </div>
+
+        <div class="hero-content">
+            <!-- Hero Heading -->
+            <h1 class="hero-heading">HERO BANNER HEADING</h1>
+            
+            <!-- Circular Orbit Container -->
+            <div class="orbit-container">
+                <!-- Central Circle with Image Display -->
+                <div class="central-circle">
+                    <div class="image-display" id="imageDisplay">
+                        <img src="asset/default.svg" alt="Default" id="displayImage">
+                        <p class="image-caption" id="imageCaption">Hover over orbit links</p>
+                    </div>
+                </div>
+                
+                <!-- Orbiting Links -->
+                <div class="orbit-path">
+                    <a href="#design" class="orbit-link" data-image="asset/design.svg" data-caption="Creative Design Solutions">
+                        <span class="link-text">Design</span>
+                        <div class="link-icon">🎨</div>
+                    </a>
+                    
+                    <a href="#development" class="orbit-link" data-image="asset/development.svg" data-caption="Web Development">
+                        <span class="link-text">Development</span>
+                        <div class="link-icon">💻</div>
+                    </a>
+                    
+                    <a href="#marketing" class="orbit-link" data-image="asset/marketing.svg" data-caption="Digital Marketing">
+                        <span class="link-text">Marketing</span>
+                        <div class="link-icon">📈</div>
+                    </a>
+                    
+                    <a href="#consulting" class="orbit-link" data-image="asset/consulting.svg" data-caption="Business Consulting">
+                        <span class="link-text">Consulting</span>
+                        <div class="link-icon">🤝</div>
+                    </a>
+                    
+                    <a href="#analytics" class="orbit-link" data-image="asset/analytics.svg" data-caption="Data Analytics">
+                        <span class="link-text">Analytics</span>
+                        <div class="link-icon">📊</div>
+                    </a>
+                    
+                    <a href="#support" class="orbit-link" data-image="asset/support.svg" data-caption="24/7 Support">
+                        <span class="link-text">Support</span>
+                        <div class="link-icon">🎧</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="90" fill="url(#consultingGradient)"/>
+  
+  <defs>
+    <linearGradient id="consultingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Consulting/handshake icon -->
+  <g transform="translate(100,100)">
+    <!-- Two hands -->
+    <g fill="#fff" opacity="0.9">
+      <!-- Left hand -->
+      <path d="M-20,-5 Q-25,-10 -20,-15 Q-15,-10 -10,-5 Q-15,0 -20,-5 Z"/>
+      <!-- Right hand -->
+      <path d="M20,-5 Q25,-10 20,-15 Q15,-10 10,-5 Q15,0 20,-5 Z"/>
+      <!-- Connecting wrists -->
+      <rect x="-10" y="-3" width="20" height="6" rx="3"/>
+    </g>
+    
+    <!-- Lightbulb (idea) -->
+    <g transform="translate(0,-25)">
+      <circle cx="0" cy="0" r="6" fill="#ffeb3b"/>
+      <rect x="-2" y="4" width="4" height="6" fill="#fff"/>
+      <line x1="-8" y1="-8" x2="-6" y2="-6" stroke="#fff" stroke-width="1"/>
+      <line x1="8" y1="-8" x2="6" y2="-6" stroke="#fff" stroke-width="1"/>
+      <line x1="0" y1="-12" x2="0" y2="-10" stroke="#fff" stroke-width="1"/>
+    </g>
+    
+    <!-- Strategy arrows -->
+    <path d="M-15,10 L-5,15 L-10,18 M5,10 L15,15 L10,18" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+  
+  <text x="100" y="170" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Consulting</text>
+</svg>

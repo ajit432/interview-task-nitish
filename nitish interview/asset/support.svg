@@ -1,0 +1,45 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="90" fill="url(#supportGradient)"/>
+  
+  <defs>
+    <linearGradient id="supportGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Support/headset icon -->
+  <g transform="translate(100,100)">
+    <!-- Headset band -->
+    <path d="M-20,-10 Q0,-25 20,-10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Left ear cup -->
+    <rect x="-25" y="-10" width="8" height="15" rx="4" fill="#fff"/>
+    <rect x="-23" y="-8" width="4" height="11" rx="2" fill="#333"/>
+    
+    <!-- Right ear cup -->
+    <rect x="17" y="-10" width="8" height="15" rx="4" fill="#fff"/>
+    <rect x="19" y="-8" width="4" height="11" rx="2" fill="#333"/>
+    
+    <!-- Microphone -->
+    <line x1="-17" y1="5" x2="-17" y2="15" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-17" cy="17" r="3" fill="#ff6b6b"/>
+    
+    <!-- Support symbols -->
+    <g transform="translate(0,20)">
+      <!-- 24/7 text -->
+      <text x="0" y="0" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="bold">24/7</text>
+      
+      <!-- Hearts -->
+      <g transform="translate(-15,8)">
+        <path d="M0,0 Q-2,-3 -4,0 Q-2,3 0,6 Q2,3 4,0 Q2,-3 0,0 Z" fill="#ff6b6b"/>
+      </g>
+      <g transform="translate(15,8)">
+        <path d="M0,0 Q-2,-3 -4,0 Q-2,3 0,6 Q2,3 4,0 Q2,-3 0,0 Z" fill="#ff6b6b"/>
+      </g>
+    </g>
+  </g>
+  
+  <text x="100" y="170" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">24/7 Support</text>
+</svg>
